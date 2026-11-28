@@ -115,7 +115,7 @@
       entering.forEach(function (entry, index) {
         var el = entry.target;
         revealObserver.unobserve(el);
-        el.style.setProperty('--reveal-delay', Math.min(index * 0.09, 0.45) + 's');
+        el.style.setProperty('--reveal-delay', Math.min(index * 0.05, 0.25) + 's');
         el.classList.add('is-visible');
 
         // Once revealed, hand the element back to its own transitions (hover states etc.).

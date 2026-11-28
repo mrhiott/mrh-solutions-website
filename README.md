@@ -11,6 +11,7 @@ no dependencies. Every file is served as-is, so any static host works.
 .
 ├── index.html              # All page content: hero, services, approach, experience, about, CTA, contact
 ├── 404.html                # Self-contained "page not found" page
+├── privacy.html            # Privacy notice (linked from the footer and the contact form)
 ├── robots.txt
 ├── sitemap.xml
 └── assets/
@@ -41,7 +42,7 @@ Everything visual is driven by the custom properties in the `:root` block at the
 - **Color:** deep spruce (`--ink`, `--dark`), warm ivory (`--paper`, `--card`), and burnished copper
   (`--accent`, plus `--dark-accent` on dark surfaces), with a sage tint for outcomes. Text colors meet WCAG AA
   contrast on the surfaces they're used on.
-- **Layout:** a 12-column grid. Section labels ("01 — Services") sit in the left three columns and headings
+- **Layout:** a 12-column grid. Section labels ("01 Services") sit in the left three columns and headings
   start at column four, which gives every section the same alignment.
 
 ## Editing content
